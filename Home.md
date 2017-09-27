@@ -57,4 +57,35 @@ lib2xml Library
 
 		`print x`
 
+### 利用例5
+`import nysolmod as n`
+
+`from nysolmod.nysolshSequence import NysolShellSequence`
+
+`xxx = NysolShellSequence()`
+
+`xxx.add( n.mcal(i="jp/0.csv",c="left($s{date},6)",a="month") )`
+
+`xxx.add( n.mcut("f=month,ret_00_00") )`
+
+`xxx.show()`
+
+`rls = xxx.run()`
+
+### 利用例6
+`import os`
+
+`import glob`
+
+`import nysolmod as n`
+
+`ilists = glob.glob("jp/*.csv")`
+
+`olists = [ilist.replace("jp","jpr") for ilist in ilists]`
+
+`xxx1 = n.mcal(c="left($s{date},6)",a="month")`
+
+`xxx2 = xxx1.msum("k=month f=longShort")`
+
+`xxx2.parallelrun(ilists,olists)`
 
