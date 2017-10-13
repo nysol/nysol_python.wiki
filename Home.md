@@ -1,4 +1,4 @@
-# pythonでmcmdを利用するライブラリ
+# pythonでmcmdを利用するライブラリ(開発中)
 
 ## install
 
