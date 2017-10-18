@@ -70,7 +70,7 @@ lib2xml Library
 
 `xxx.add( nm.mcut("f=month,ret_00_00") )`
 
-`xxx.add( nm.writelist(xxx) )`
+`xxx.add( nm.writelist(rls) )`
 
 `xxx.show()`
 
