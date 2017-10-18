@@ -66,17 +66,17 @@ lib2xml Library
 
 `xxx = ns.script()`
 
-`xxx.add( n.mcal(c="left($s{date},6)",a="month"),i="jp/0.csv")`
+`xxx.add( nm.mcal(c="left($s{date},6)",a="month"),i="jp/0.csv")`
 
-`xxx.add( n.mcut("f=month,ret_00_00") )`
+`xxx.add( nm.mcut("f=month,ret_00_00") )`
 
-`xxx.add( n.writelist(xxx) )`
+`xxx.add( nm.writelist(xxx) )`
 
 `xxx.show()`
 
 `xxx.run()`
 
-`print xxx`
+`print rls`
 
 ### 利用例6
 `import os`
