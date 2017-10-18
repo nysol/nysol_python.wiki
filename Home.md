@@ -14,15 +14,15 @@ lib2xml Library
 
 ### 利用例1
 
-`import nysolmod as n`
+`import nysol.mod as nm`
 
-`xxx1 = n.mcal(i="jp/0.csv",c="left($s{date},6)",a="month").mcut("f=month,ret_00_00").msum({"k":"month","f":"ret_00_00"})`
+`xxx1 = nm.mcal(i="jp/0.csv",c="left($s{date},6)",a="month").mcut("f=month,ret_00_00").msum({"k":"month","f":"ret_00_00"})`
 
 `xxx1.run()`
 
 ### 利用例2
 
-`import nysolmod as n`
+`import nysol.mod as nm`
 
 `para1 = { "i":"jp/0.csv", "c":"left($s{date},6)","a":"month"}`
 
@@ -30,24 +30,24 @@ lib2xml Library
 
 `para3 = { "k":"month","f":"ret_00_00","o":"rls000"}`
 
-`xxx1 = n.mcal(para1).mcut(para2).msum(para3)`
+`xxx1 = nm.mcal(para1).mcut(para2).msum(para3)`
 
 `xxx1.run()`
 
 ### 利用例3
 
-`import nysolmod as n`
+`import nysol.mod as nm`
 
-`xxx1 = n.mcal(i="0.csv",c="left($s{date},6)",a="month").mcut("f=month,ret").msum("k=month f=ret")`
+`xxx1 = nm.mcal(i="0.csv",c="left($s{date},6)",a="month").mcut("f=month,ret").msum("k=month f=ret")`
 
-`xxx2 = n.mcal(i="0.csv",c="left($s{date},6)",a="month").mcut("f=month,ret").mjoin(k="month",f="ret:mret0000",m=xxx1)`
+`xxx2 = nm.mcal(i="0.csv",c="left($s{date},6)",a="month").mcut("f=month,ret").mjoin(k="month",f="ret:mret0000",m=xxx1)`
 
 `xxx2.run()`
 
 ### 利用例4
-`import nysolmod as n`
+`import nysol.mod as nm`
 
-`xxx1 = n.mcal(i="xxxx.csv",c="left($s{date},6)",a="month")`
+`xxx1 = nm.mcal(i="xxxx.csv",c="left($s{date},6)",a="month")`
 
 `xxx2 = xxx1.msum({"k":"month","f":"val"})`
 
@@ -58,32 +58,38 @@ lib2xml Library
 `　　　　print x`
 
 ### 利用例5
-`import nysolmod as n`
+`import nysol.mod as nm`
 
-`from nysolmod.nysolshSequence import NysolShellSequence`
+`import nysol.shell as ns`
 
-`xxx = NysolShellSequence()`
+`rls = []`
 
-`xxx.add( n.mcal(i="jp/0.csv",c="left($s{date},6)",a="month") )`
+`xxx = ns.script()`
+
+`xxx.add( n.mcal(c="left($s{date},6)",a="month"),i="jp/0.csv")`
 
 `xxx.add( n.mcut("f=month,ret_00_00") )`
 
+`xxx.add( n.writelist(xxx) )`
+
 `xxx.show()`
 
-`rls = xxx.run()`
+`xxx.run()`
+
+`print xxx`
 
 ### 利用例6
 `import os`
 
 `import glob`
 
-`import nysolmod as n`
+`import nysol.mod as nm`
 
 `ilists = glob.glob("jp/*.csv")`
 
 `olists = [ilist.replace("jp","jpr") for ilist in ilists]`
 
-`xxx1 = n.mcal(c="left($s{date},6)",a="month")`
+`xxx1 = nm.mcal(c="left($s{date},6)",a="month")`
 
 `xxx2 = xxx1.msum("k=month f=longShort")`
 
