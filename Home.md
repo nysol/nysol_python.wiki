@@ -66,7 +66,9 @@ lib2xml Library
 
 `xxx = ns.script()`
 
-`xxx.add( nm.mcal(c="left($s{date},6)",a="month"),i="jp/0.csv")`
+`xxx.add( nm.readcsv("jp/0.csv") )`
+
+`xxx.add( nm.mcal(c="left($s{date},6)",a="month"))`
 
 `xxx.add( nm.mcut("f=month,ret_00_00") )`
 
