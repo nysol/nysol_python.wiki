@@ -4,8 +4,8 @@
 
 `pip install git+https://github.com/nysol/nysol_python.git`
 
-## soruce install
-`pip install git+https://github.com/nysol/nysol_python.git`
+## local soruce install
+`cd nysol`
 
 `python setup.py build`
 
@@ -104,4 +104,3 @@ lib2xml Library
 `xxx2 = xxx1.msum("k=month f=longShort")`
 
 `xxx2.parallelrun(ilists,olists)`
-
