@@ -4,6 +4,13 @@
 
 `pip install git+https://github.com/nysol/nysol_python.git`
 
+## soruce install
+`pip install git+https://github.com/nysol/nysol_python.git`
+
+`python setup.py build`
+`python setup.py install`
+
+
 ## 必要なもの
 
 c++ compiler
