@@ -63,5 +63,5 @@ lib2xml Library
 
 `　　if x[6] == "201608":`
 
-`　　　　print x`
+`　　　　print (x)`
 
