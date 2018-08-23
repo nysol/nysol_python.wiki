@@ -61,7 +61,7 @@ lib2xml Library
 
 `for x in xxx2:`
 
-`　　if x[6] == "201608":`
+`　　if x[-1] == "201608":`
 
 `　　　　print(x)`
 
