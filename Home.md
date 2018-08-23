@@ -57,7 +57,7 @@ lib2xml Library
 
 `xxx1 = nm.mcal(i="jp/0.csv",c="left($s{date},6)",a="month")`
 
-`xxx2 = xxx1.msum({"k":"month","f":"val"})`
+`xxx2 = xxx1.msum({"k":"month","f":"ret_00_00"})`
 
 `for x in xxx2:`
 
