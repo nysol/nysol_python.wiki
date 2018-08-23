@@ -46,9 +46,9 @@ lib2xml Library
 
 `import nysol.mcmd as nm`
 
-`xxx1 = nm.mcal(i="0.csv",c="left($s{date},6)",a="month").mcut("f=month,ret").msum("k=month f=ret")`
+`xxx1 = nm.mcal(i="0.csv",c="left($s{date},6)",a="month").mcut("f=month,ret_00_00").msum("k=month f=ret")`
 
-`xxx2 = nm.mcal(i="0.csv",c="left($s{date},6)",a="month").mcut("f=month,ret").mjoin(k="month",f="ret:mret0000",m=xxx1)`
+`xxx2 = nm.mcal(i="0.csv",c="left($s{date},6)",a="month").mcut("f=month,ret_00_00").mjoin(k="month",f="ret_00_00:mret0000",m=xxx1)`
 
 `xxx2.run()`
 
