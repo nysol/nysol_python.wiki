@@ -1,4 +1,4 @@
-# pythonでmcmdを利用するライブラリ(開発中)
+# pythonでmcmdを利用するライブラリ(β版)
 
 ## install
 
@@ -52,7 +52,29 @@ lib2xml Library
 
 `xxx2.run()`
 
-### 利用例4
+### 利用例5
+
+`import nysol.mcmd as nm`
+
+`xxx1 = None`
+
+`xxx1 <<= nm.mcal(i="jp/0.csv",c="left($s{date},6)",a="month")`
+
+`xxx1 <<= nm.mcut("f=month,ret_00_00")`
+
+`xxx1 <<= nm.msum("k=month f=ret_00_00")`
+
+`xxx2 = None`
+
+`xxx2 <<= nm.mcal(i="jp/0.csv",c="left($s{date},6)",a="month")`
+
+`xxx2 <<= nm.mcut("f=month,ret_00_00")`
+
+`xxx2 <<= nm.mjoin(k="month",f="ret_00_00:mret0000",m=xxx1)`
+
+`xxx2.run()`
+
+### 利用例5
 `import nysol.mcmd as nm`
 
 `xxx1 = nm.mcal(i="jp/0.csv",c="left($s{date},6)",a="month")`
