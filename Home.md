@@ -46,16 +46,16 @@ lib2xml Library
 
 `import nysol.mcmd as nm`
 
-`xxx1 = nm.mcal(i="0.csv",c="left($s{date},6)",a="month").mcut("f=month,ret_00_00").msum("k=month f=ret_00_00")`
+`xxx1 = nm.mcal(i="jp/0.csv",c="left($s{date},6)",a="month").mcut("f=month,ret_00_00").msum("k=month f=ret_00_00")`
 
-`xxx2 = nm.mcal(i="0.csv",c="left($s{date},6)",a="month").mcut("f=month,ret_00_00").mjoin(k="month",f="ret_00_00:mret0000",m=xxx1)`
+`xxx2 = nm.mcal(i="jp/0.csv",c="left($s{date},6)",a="month").mcut("f=month,ret_00_00").mjoin(k="month",f="ret_00_00:mret0000",m=xxx1)`
 
 `xxx2.run()`
 
 ### 利用例4
 `import nysol.mcmd as nm`
 
-`xxx1 = nm.mcal(i="xxxx.csv",c="left($s{date},6)",a="month")`
+`xxx1 = nm.mcal(i="jp/0.csv",c="left($s{date},6)",a="month")`
 
 `xxx2 = xxx1.msum({"k":"month","f":"val"})`
 
