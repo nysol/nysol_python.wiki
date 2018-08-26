@@ -2,7 +2,7 @@
 
 ## install
 
-`pip install git+https://github.com/nysol/nysol_python.git`
+`pip install nysol`
 
 ## local soruce install
 `cd nysol`
